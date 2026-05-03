@@ -1,0 +1,9 @@
+{
+  "name": "Sara",
+  "short_name": "Sara",
+  "description": "Your personal AI memory",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c0c0f",
+  "theme_color": "#7c6bff"
+}

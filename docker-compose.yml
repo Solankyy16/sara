@@ -1,0 +1,13 @@
+version: "3.9"
+services:
+  sara:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./sara_db:/app/sara_db
+      - ./wiki:/app/wiki
+      - ./briefings:/app/briefings
+    env_file:
+      - .env
+    restart: unless-stopped
